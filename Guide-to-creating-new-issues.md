@@ -7,7 +7,8 @@
 # Step Two
   Newly created issues should automatically be added to the ToDo's column...
   If it is automatically added to the ToDo's column please add it there before moving to In progress
-  If the issue is automatically added to the ToDo's column, move it to In Progress when the issue is being worked
+  If the issue is automatically added to the ToDo's column please assign the issue to yourself
+  And lastly, move the newly created issue to In Progress when the issue is being worked
 
 # Step three
   Once finished with the work...
