@@ -14,4 +14,4 @@
   Once finished with the work...
   If this is a deliverables task, please move the issue to the ready for review column,
   Please Edit the issue and provide any relevant links to the deliverables themselves.
-  If this is a code task please see our guide on creating pull requests HERE
+  If this is a code task please see our guide on creating pull requests [HERE](https://github.com/baylend123/hair-bnb/wiki/Guide-to-creating-a-new-pull-request)
